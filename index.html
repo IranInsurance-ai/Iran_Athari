@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بیمه ایران - نمایندگی اطهری (کد 8191)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    body {
+      background-color: #f4faff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #005baa;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header img {
+      height: 50px;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background-color: #e1f0ff;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #005baa;
+    }
+    .hero p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .service {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .service h3 {
+      color: #005baa;
+      margin-bottom: 0.5rem;
+    }
+    .calculator-section {
+      padding: 2rem;
+      background-color: #ffffff;
+      margin: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .calculator-section h2 {
+      color: #005baa;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .calculator-form {
+      max-width: 600px;
+      margin: auto;
+    }
+    .calculator-form select,
+    .calculator-form input {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .calculator-form button {
+      background-color: #005baa;
+      color: white;
+      padding: 0.7rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .result-box {
+      text-align: center;
+      font-weight: bold;
+      color: #005baa;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://bimehiran.ir/images/logo.png" alt="لوگو بیمه ایران">
+    <nav>
+      <a href="#">خانه</a>
+      <a href="#services">خدمات</a>
+      <a href="#about">درباره ما</a>
+      <a href="#form">مشاوره آنلاین</a>
+      <a href="#calculator">محاسبه بیمه</a>
+      <a href="#contact">تماس با ما</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>نمایندگی رسمی بیمه ایران - اطهری (کد ۸۱۹۱)</h1>
+    <p>ارائه دهنده انواع خدمات بیمه‌ای با پشتیبانی تخصصی و سریع</p>
+  </section>
+
+  <section id="services" class="services">
+    <div class="service">
+      <h3>بیمه شخص ثالث</h3>
+      <p>صدور آنی بیمه‌نامه با تخفیف ویژه</p>
+    </div>
+    <div class="service">
+      <h3>بیمه بدنه خودرو</h3>
+      <p>پوشش کامل خسارات و مزایای نقدی</p>
+    </div>
+    <div class="service">
+      <h3>بیمه عمر و سرمایه‌گذاری</h3>
+      <p>آینده‌نگری هوشمند با سود تضمینی</p>
+    </div>
+    <div class="service">
+      <h3>بیمه درمان تکمیلی</h3>
+      <p>پوشش جامع درمانی برای افراد و گروه‌ها</p>
+    </div>
+  </section>
+
+  <section id="calculator" class="calculator-section">
+    <h2>استعلام آنلاین نرخ بیمه شخص ثالث (از طریق قبضینو)</h2>
+    <div class="calculator-form">
+      <label>نوع خودرو:</label>
+      <select id="carType">
+        <option value="pride">پراید</option>
+        <option value="peugeot">پژو</option>
+        <option value="luxury">لوکس</option>
+        <option value="truck">وانت/کامیون</option>
+      </select>
+      <label>سال ساخت:</label>
+      <input type="number" id="carYear" placeholder="مثلاً 1399">
+      <label>درصد تخفیف عدم خسارت:</label>
+      <input type="number" id="discount" placeholder="مثلاً 30">
+      <label>سقف پوشش مالی (تومان):</label>
+      <select id="coverage">
+        <option value="320000000">320 میلیون</option>
+        <option value="400000000">400 میلیون</option>
+        <option value="800000000">800 میلیون</option>
+      </select>
+      <label>مدت اعتبار بیمه:</label>
+      <select id="duration">
+        <option value="1y">یک‌ساله (عادی)</option>
+        <option value="6m">شش‌ماهه</option>
+        <option value="3m">سه‌ماهه</option>
+        <option value="1m">یک‌ماهه (کوتاه‌مدت)</option>
+      </select>
+      <button onclick="getInsuranceRate()">استعلام نرخ</button>
+      <div class="result-box" id="resultBox"></div>
+    </div>
+  </section>
+
+  <script>
+    async function getInsuranceRate() {
+      const type = document.getElementById("carType").value;
+      const year = document.getElementById("carYear").value;
+      const discount = document.getElementById("discount").value;
+      const coverage = document.getElementById("coverage").value;
+      const duration = document.getElementById("duration").value;
+
+      const url = `https://api.ghabzino.com/v1/insurance/thirdparty?carType=${type}&modelYear=${year}&discount=${discount}&coverage=${coverage}&duration=${duration}`;
+
+      try {
+        const response = await fetch(url, {
+          method: 'GET',
+          headers: {
+            'Authorization': 'Bearer 8D39FB12BDEA4CBCB0BB5A4183B030ED',
+            'Content-Type': 'application/json'
+          }
+        });
+        const data = await response.json();
+        document.getElementById("resultBox").innerText = `✅ نرخ نهایی: ${data.price.toLocaleString()} تومان`;
+      } catch (error) {
+        document.getElementById("resultBox").innerText = "❌ خطا در دریافت اطلاعات. لطفاً دوباره تلاش کنید.";
+      }
+    }
+  </script>
+
+</body>
+</html>
